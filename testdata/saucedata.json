@@ -1,0 +1,16 @@
+[{
+    "username":"standard_user",
+   "password":" secret_sauce",
+   "expectedOutcome":"Successful Login"},
+
+   {
+    "username":"problem_user",
+   "password":" secret_sauce",
+   "expectedOutcome":"Successful Login"},
+   {
+    "username":"performace_glitch_user",
+
+   "password":" secret_sauce",
+   "expectedOutcome":"Successful Login"}
+
+]
